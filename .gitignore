@@ -1,0 +1,39 @@
+# Python cache / bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# Django database
+db.sqlite3
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# IDE / editor configs
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
+
+# Compiled / build files
+*.pot
+*.pyc
+*.pyo
+*.pyd
+*.so
+
+# Sphinx documentation build
+docs/_build/
+
+# Environment variables
+.env.local
+.env.prod
+.env.dev
