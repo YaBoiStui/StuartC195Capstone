@@ -1,39 +1,19 @@
-# Python cache / bytecode
+# ── Django/Python
 __pycache__/
 *.py[cod]
-*$py.class
-
-# Virtual environments
+*.egg-info/
+.env
 venv/
-.env/
-.venv/
-
-# Django database
+env/
+*.sqlite3
 db.sqlite3
 
-# OS-specific files
-.DS_Store
-Thumbs.db
+# ── Static/media cache
+staticfiles/
+media/
 
-# IDE / editor configs
-.vscode/
-.idea/
-*.swp
-
-# Logs
-*.log
-
-# Compiled / build files
-*.pot
-*.pyc
-*.pyo
-*.pyd
-*.so
-
-# Sphinx documentation build
-docs/_build/
-
-# Environment variables
-.env.local
-.env.prod
-.env.dev
+# ── Sphinx docs
+# (If your file previously ignored docs/_build, remove that line.)
+!docs/
+!docs/_build/
+!docs/_build/**
