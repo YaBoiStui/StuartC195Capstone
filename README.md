@@ -22,7 +22,7 @@ comments, and listing upcoming events.
 
     ``` bash
     git clone https://github.com/YaBoiStui/StuartC195Capstone
-    cd StuartC195
+    cd StuartC195Capstone
     ```
 
 2.  **Create and activate virtual environment**
