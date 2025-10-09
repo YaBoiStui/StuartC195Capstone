@@ -21,7 +21,7 @@ comments, and listing upcoming events.
 1.  **Clone the repository**
 
     ``` bash
-    git clone <your_repo_link_here>
+    git clone https://github.com/YaBoiStui/StuartC195Capstone
     cd StuartC195
     ```
 
