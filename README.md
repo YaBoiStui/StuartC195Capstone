@@ -71,19 +71,13 @@ comments, and listing upcoming events.
     docker build -t stuartc195 .
     ```
 
-2.  **Run migrations (first time only)**
-
-    ``` bash
-    docker run --rm stuartc195 python manage.py migrate
-    ```
-
-3.  **Run the container**
+2.  **Run the container**
 
     ``` bash
     docker run -p 8000:8000 stuartc195
     ```
 
-4.  **Access in browser** Visit <http://127.0.0.1:8000>.
+3.  **Access in browser** Visit <http://127.0.0.1:8000>.
 
 ------------------------------------------------------------------------
 
